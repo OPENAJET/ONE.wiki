@@ -21,5 +21,9 @@ In our tutorial we will use a 1920x1080 px projector. If you use another project
 * There must be sufficient UV light. (Please do not use any projector which produces too little UV light or has a strong UV/IR filter.)
 * The projector must have mounting threads on the underside.
 * Easy to reach color wheel.
+* Optimal but not mandatory is a serial interface.
+* Suitable for ceiling mounting.
+* Manual keystone function. (No automatic keystone!)
+
 
 
