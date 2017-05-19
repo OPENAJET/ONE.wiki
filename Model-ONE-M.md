@@ -9,7 +9,8 @@
 * Estimated costs: Depending on projector used 300-450$
 * Firmware: nanoDLP instead of AJET firmware
 
-## Partlist:[PARTLIST](https://github.com/OPENAJET/ONE/blob/master/one-m/buildingguide/partslist.md)
+## Partlist:
+[PARTLIST](https://github.com/OPENAJET/ONE/blob/master/one-m/buildingguide/partslist.md)
 
 
 ## 1. Select the correct projector:
