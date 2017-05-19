@@ -11,3 +11,6 @@
 ## Partlist:
 https://github.com/OPENAJET/ONE/blob/master/one-m/buildingguide/partslist.md
 
+## Select the correct projector:
+
+
