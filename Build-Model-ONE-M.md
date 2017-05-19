@@ -1,11 +1,5 @@
 # Model ONE-M!
-[img](https://openajet.com/wp-content/uploads/2017/05/IMG_1366-e1495206828940.jpg)
-
-
-## Technical Details:
-* Buildsurface X in mm: 240
-* Buildsurface Y in mm: 135
-* Buildsurface Z in mm: 150-200
+![](https://openajet.com/wp-content/uploads/2017/05/IMG_1366-e1495206828940.jpg)* Buildsurface Z in mm: 150-200
 * Z Resolution in micron: up to 0,5 micron (calculated)
 * XY Resolution in micron: 125 micron
 * Estimated costs: Depending on projector used 300-450$
