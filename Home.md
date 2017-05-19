@@ -23,7 +23,7 @@ Now I added up how much a serial production would cost, immediately it became cl
 I decided to develop a professional version of the AJET, the AJET Per. Because this will cost, however, far more than 500$, I have resolved to publish the plans for the AJET ONE free of charge.
 It was an aim that nearly everybody can afford the AJET and now this becomes true.
 I hope that together with the community wonderful project originates.
-
+## https://www.openajet.com
 ## Tutorials:
 [AJET ONE-M](https://github.com/OPENAJET/ONE/wiki/Build-Model-ONE-M#model-one-m)
 
