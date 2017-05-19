@@ -46,13 +46,14 @@ The following parts are required.
 * One Sparkfun Big Easy driver
 * 12V 5A Power Supply
 * Step Down Driver 
-* Nema 17 with 1:27 Gear
+* Nema 17 1.8° with 1:27 Gear
 * 9G Micro Servo
 * 2 Endstopps
 * Projector
 * IR Sender if projector dont have a serial interface
 
 In the part list you will find the exact descriptions later.
+
 
 
 
