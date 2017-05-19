@@ -1,5 +1,5 @@
 # Model ONE-M!
-[](https://openajet.com/wp-content/uploads/2017/05/IMG_1366-e1495206828940.jpg)
+[img](https://openajet.com/wp-content/uploads/2017/05/IMG_1366-e1495206828940.jpg)
 
 
 ## Technical Details:
