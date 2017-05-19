@@ -27,6 +27,13 @@ In our tutorial we will use a 1920x1080 px projector. If you use another project
 * If you want to use an LED or even LASER projector, check in any case whether and how much lightoutput you get in the 400nm range.
 ## 2. The Vat
 Here is probably the biggest advantage of the AJET. As a tank almost every plastic container can be used, which corresponds to the size of the desired buildvolume.Due to the top-down concept there are no special coatings needed.
+(Keep in mind, that you will need to fill this tank later with resin and support liquid)
+
+### Details for the tank of the AJET ONE-M
+* Length: from 260mm to 300mm
+* Width: from 155mm to 200mm
+* Height: from 170mm to 250mm
+
 
 
 
