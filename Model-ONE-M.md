@@ -24,6 +24,8 @@ In our tutorial we will use a 1920x1080 px projector. If you use another project
 * Optimal but not mandatory is a serial interface.
 * Suitable for ceiling mounting.
 * Manual keystone function. (No automatic keystone!)
+* If you want to use an LED or even LASER projector, check in any case whether and how much lightoutput you get in the 400nm range.
+
 
 
 
