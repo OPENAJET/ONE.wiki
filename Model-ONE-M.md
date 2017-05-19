@@ -51,6 +51,7 @@ The following parts are required.
 * 2 Endstopps
 * Projector
 * IR Sender if projector dont have a serial interface
+* Some breadboards (to solder)
 
 In the part list you will find the exact descriptions later.
 
