@@ -52,6 +52,7 @@ The following parts are required.
 * Projector
 * IR Sender if projector dont have a serial interface
 * Some breadboards (to solder)
+* 4 Pushbuttons
 
 In the part list you will find the exact descriptions later.
 
