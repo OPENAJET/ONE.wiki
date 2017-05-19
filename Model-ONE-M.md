@@ -16,5 +16,7 @@ Depending on budget and desired print quality, in principle any projector resolu
 The later XY resolution of the printer is determined by the resolution of the projector and the buildsurface.
 In our tutorial we will use a 1920x1080 px projector. If you use another projector, you can use our tools to calculate the XY resolution (http://www.openajet.com/tools).
 #### Properties, which the projector must fulfill according to our experience!
+* Most of you know it, but again to the information it MUST be a DLP Projector!
+* At least 2500 ANSI-Lumen
 
 
