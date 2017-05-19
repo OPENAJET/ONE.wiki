@@ -18,5 +18,8 @@ In our tutorial we will use a 1920x1080 px projector. If you use another project
 #### Properties, which the projector must fulfill according to our experience!
 * Most of you know it, but again to the information it MUST be a DLP Projector!
 * At least 2500 ANSI-Lumen
-* There must be sufficient UV light. (Please do not use any projector which produces too little UV light or has a strong UV filters.)
+* There must be sufficient UV light. (Please do not use any projector which produces too little UV light or has a strong UV/IR filter.)
+* The projector must have mounting threads on the underside.
+* Easy to reach color wheel.
+
 
