@@ -1,5 +1,5 @@
 # Model ONE-M!
-![](https://openajet.com/wp-content/uploads/2017/05/IMG_1389-e1495207194309.jpg)
+[](https://openajet.com/wp-content/uploads/2017/05/IMG_1389-e1495207194309.jpg)
 * Buildsurface Z in mm: 150-200
 * Z Resolution in micron: up to 0,5 micron (calculated)
 * XY Resolution in micron: 125 micron
