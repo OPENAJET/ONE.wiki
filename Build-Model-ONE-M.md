@@ -1,8 +1,14 @@
 # Model ONE-M!
-![openajetprint](http://openajet.com/wp-content/uploads/2017/05/IMG_1389-e1495207194309.jpg)lculated)
-* XY Resolution in micron: 125 micron
-* Estimated costs: Depending on projector used 300-450$
-* Firmware: nanoDLP instead of AJET firmware
+![openajetprint](http://openajet.com/wp-content/uploads/2017/05/IMG_1389-e1495207194309.jpg)
+
+## Technical Details:
+ * Buildsurface X in mm: 240
+ * Buildsurface Y in mm: 135
+ * Buildsurface Z in mm: 150-200
+ * Z Resolution in micron: up to 0,5 micron (calculated)
+ * XY Resolution in micron: 125 micron
+ * Estimated costs: Depending on projector used 300-450$
+ * Firmware: nanoDLP instead of AJET firmware
 
 ## Partlist:
 [PARTLIST](https://github.com/OPENAJET/ONE/blob/master/one-m/buildingguide/partslist.md)
