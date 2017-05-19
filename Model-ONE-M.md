@@ -3,6 +3,7 @@
 ## Technical Details:
 * Buildsurface X in mm: 240
 * Buildsurface Y in mm: 135
+* Buildsurface Z in mm: 150-200
 * Z Resolution in micron: up to 0,5 micron (calculated)
 * XY Resolution in micron: 125 micron
 * Estimated costs: Depending on projector used 300-450$
