@@ -15,5 +15,6 @@ https://github.com/OPENAJET/ONE/blob/master/one-m/buildingguide/partslist.md
 Depending on budget and desired print quality, in principle any projector resolution can be used.
 The later XY resolution of the printer is determined by the resolution of the projector and the buildsurface.
 In our tutorial we will use a 1920x1080 px projector. If you use another projector, you can use our tools to calculate the XY resolution (http://www.openajet.com/tools).
+#### Properties, which the projector must fulfill according to our experience!
 
 
