@@ -1,12 +1,7 @@
 # Model ONE-M
 
 ## Technical Details:
-*Buildsurface X in mm:
-
-240
-*Buildsurface Y in mm:
-
-135
-*XY Resolution in micron:
-
-125
+* Buildsurface X in mm: 240
+* Buildsurface Y in mm: 135
+* Z Resolution in micron: up to 0,5 micron (calculatet)
+* XY Resolution in micron: 125 micron
