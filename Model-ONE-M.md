@@ -9,5 +9,5 @@
 * Firmware: nanoDLP instead of AJET firmware
 
 ## Partlist:
-https://github.com/OPENAJET/ONE/one-m/buildingguide/partslist.md
+https://github.com/OPENAJET/ONE/blob/master/one-m/buildingguide/partslist.md
 
