@@ -37,6 +37,23 @@ Here is probably the biggest advantage of the AJET. As a tank almost every plast
 * Height: from 170mm to 250mm
 * We recommend a container with a cover, since a different container and construction platform can be used later for each color and resin.
 
+## 3. The Electronic
+The following parts are required.
+
+* Raspberry pi 2 or higher
+* Arduino Uno
+* 2004 LCD with i2c or Serial backpack
+* One Sparkfun Big Easy driver
+* 12V 5A Power Supply
+* Step Down Driver 
+* Nema 17 with 1:27 Gear
+* 9G Micro Servo
+* 2 Endstopps
+* Projector
+* IR Sender if projector dont have a serial interface
+
+In the part list you will find the exact descriptions later.
+
 
 
 
