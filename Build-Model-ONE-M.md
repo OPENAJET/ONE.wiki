@@ -1,4 +1,6 @@
 # Model ONE-M!
+![](https://openajet.com/wp-content/uploads/2017/05/ajetrender3-e1495295402669.png)
+
 ![openajetprint](http://openajet.com/wp-content/uploads/2017/05/IMG_1389-e1495207194309.jpg)
 
 ## Technical Details:
