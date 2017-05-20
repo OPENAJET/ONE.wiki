@@ -59,7 +59,7 @@ The following parts are required.
 
 In the part list you will find the exact descriptions later.
 ## 4. BULDING THE FRAME
-### Partlist:
+### Bill of materials:
 * 4X 1000mm 20x20 V-Slot Beams
 * 8X 500mm 20x20 V-Slot Beams
 * 12x 300mm 20x20 V-Slot Beams
