@@ -63,7 +63,9 @@ In the part list you will find the exact descriptions later.
 * 4X 1000mm 20x20 V-Slot Beams
 * 8X 500mm 20x20 V-Slot Beams
 * 12x 300mm 20x20 V-Slot Beams
-* 25x Edge cubes (3 side connector)
+* 8x Edge cubes (3 side connector)
+* 20x 90° Corner Brackets (20x20 V-Slot compatible)
+
 
 
 
