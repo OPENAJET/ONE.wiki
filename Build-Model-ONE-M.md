@@ -57,6 +57,8 @@ The following parts are required.
 * 4 Pushbuttons
 
 In the part list you will find the exact descriptions later.
+## 4. BULDING THE FRAME
+
 
 
 
