@@ -1,5 +1,5 @@
 # Model ONE-M!
-![](http://openajet.com/wp-content/uploads/2017/05/ajetrender3-e1495295402669.png)
+![](http://openajet.com/wp-content/uploads/2017/05/1e4663_5ba3507528214570849936c8b4c1c469-mv2.png)
 
 ![openajetprint](http://openajet.com/wp-content/uploads/2017/05/IMG_1389-e1495207194309.jpg)
 
