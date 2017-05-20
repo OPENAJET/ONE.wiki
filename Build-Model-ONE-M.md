@@ -55,6 +55,7 @@ The following parts are required.
 * IR Sender if projector dont have a serial interface
 * Some breadboards (to solder)
 * 4 Pushbuttons
+* If you like to build our securyty and comfort board you will need a second arduino a ir-led and a light sensor.
 
 In the part list you will find the exact descriptions later.
 ## 4. BULDING THE FRAME
