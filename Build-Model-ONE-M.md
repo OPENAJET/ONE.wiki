@@ -39,7 +39,7 @@ Here is probably the biggest advantage of the AJET. As a tank almost every plast
 * Height: from 170mm to 250mm
 * We recommend a container with a cover, since a different container and construction platform can be used later for each color and resin.
 
-## 3. The Electronic
+## 3. The Electronics
 The following parts are required.
 
 * Raspberry pi 2 or higher
